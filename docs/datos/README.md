@@ -12,6 +12,17 @@ Estos CSV permiten revisar las cifras publicadas con más precisión que las tab
 | [motor.csv](motor.csv) | 40 ejecuciones de cinco segundos, con el primer segundo fuera de las estadísticas de estado estable. |
 | [tonos.csv](tonos.csv) | Frecuencias de búsqueda y niveles de los órdenes 9, 25 y 27. Varias filas corresponden a un mismo ensayo. |
 | [filtro.csv](filtro.csv) | Respuesta del FIR de reducción con 96 kHz internos y salida a 48 kHz, en pasos de 100 Hz. |
+| [smoke-logic-01.csv](smoke-logic-01.csv) | Cuatro exportaciones del AU en Logic Pro. Incluye la huella SHA-256 de cada WAV, niveles, estéreo y energía relativa en graves. |
+
+## Smoke 01 en Logic Pro
+
+Las letras A–D coinciden con las [cuatro cadenas de la sesión](../smoke-logic-01.md). Las huellas identifican los WAV completos, incluidas sus cabeceras. Los nombres se conservan tal como se exportaron. El campo `frames` cuenta fotogramas estéreo y `seconds` se obtiene al dividir por `fs` en Hz.
+
+1. **Archivo completo.** Para cada WAV original a 48 kHz, se leyeron `input_i` y `input_tp` de `ffmpeg -hide_banner -i toma.wav -af loudnorm=print_format=json -f null -` con FFmpeg 7.1.6. Esos valores de entrada corresponden a `LUFS_I` y `dBTP`. La ganancia fija de comparación, `gain_to_minus20_dB`, se calcula como `−20 − LUFS_I`.
+2. **Canales.** Sobre los fotogramas completos, `L_R_dB` es la diferencia entre niveles RMS y `rho` la correlación de Pearson a retardo cero. Para `mono_dB` se divide la potencia media de `(L+R)/2` por el promedio de las potencias de L y R y se aplica `10 log10`. Una cifra negativa indica cuánto baja el nivel con esa convención de suma.
+3. **Grave a igual sonoridad.** Para `delta_20_120_Hz_dB` se tomaron los primeros 60 compases de 4/4 a 118,3855 BPM (5 838 552 fotogramas desde el inicio). Se aplicaron ventanas Hann periódicas completas de 8 192 muestras con saltos de 4 096. Se sumaron los módulos al cuadrado de la FFT de ambos canales en las celdas con `20 ≤ f < 120 Hz`. Se aplicó la ganancia de comparación de cada versión y se expresó el cociente de potencias en dB respecto de A. La sonoridad que determina esa ganancia se midió en cada WAV completo.
+
+La tabla permite revisar las diferencias publicadas y cotejar los archivos por su huella. Repetir las mediciones de señal requiere los WAV privados. Los otros seis CSV corresponden al banco original, independiente de Logic.
 
 ## Cálculos que se pueden contrastar
 

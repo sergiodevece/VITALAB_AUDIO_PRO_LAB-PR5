@@ -6,6 +6,8 @@
 
 [Informe original con gráficas en PDF](Nocturno-UI05.1-Auditoria.pdf) · [Mediciones y método de lectura](datos/README.md)
 
+**Prueba posterior en Logic Pro.** El [Smoke 01 del AU](smoke-logic-01.md) compara cuatro cadenas a 48 kHz con otro preset y una interpretación distinta. El balance del sintetizador solo fue de +0,67 dB a favor de L. La correlación pasó de +0,465 a +0,142 al añadir LAB2C y LABQ8. Estas medidas describen las cadenas completas. Las secciones siguientes y el PDF conservan los resultados del banco original.
+
 ## 1. Qué contiene la toma
 
 Se analizó el WAV estéreo completo de 175,616 s, con 8 429 568 fotogramas a 48 kHz y 24 bits. La comparación del sonido se hizo con dos ventanas de igual duración. El preset 12 disponible era anterior a la toma. El MIDI, el mapa y el estado exacto al iniciar REC no estaban disponibles para esta auditoría.

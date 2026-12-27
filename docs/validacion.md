@@ -2,7 +2,7 @@
 
 # Qué se ha probado en cada versión
 
-**Última revisión documental del 27 de diciembre de 2026.** La última interfaz documentada es UI05.1. La evidencia de compilación y firma de los tres formatos en Apple Silicon corresponde a UI04. Los resultados portables y la experiencia musical se registran por separado.
+**Última revisión documental del 27 de diciembre de 2026.** UI05.1 cuenta con una prueba musical del AU en Logic Pro y pruebas de AU y VST3 en Apple Silicon. La última evidencia conjunta de compilación y firma de los tres formatos, incluido el Standalone, corresponde a UI04.
 
 ## Evolución del instrumento
 
@@ -14,7 +14,7 @@
 | UI03 | Selección de entradas MIDI en Standalone, monitor de mensajes y SEQ HOLD independiente. | 65 comprobaciones adicionales. Se conserva la compatibilidad con los presets de 98 parámetros. |
 | UI04 | MIDI Learn, asistente de ocho mandos, perfiles, PICKUP y controles del M32. | Pruebas portables, compilación y firma en Mac y recepción física del M32. |
 | UI05 | Grabadora integrada en Standalone para WAV, MIDI, preset y mapa. | Pruebas de archivos, concurrencia, duración y comparación de señal con UI04. |
-| UI05.1 | Firma **designed by SerxDev** sobre AGE, DRIFT y VARIATION. | Cambio visual acotado y nueva regresión. [Auditoría de audio](auditoria.md) sobre el núcleo y una toma estéreo. |
+| UI05.1 | Firma **designed by SerxDev** sobre AGE, DRIFT y VARIATION. | Regresión, [auditoría de audio](auditoria.md), AU y VST3 para Apple Silicon y [Smoke 01 del AU en Logic](smoke-logic-01.md). |
 
 ## UI04 en macOS ARM64
 
@@ -55,17 +55,35 @@ Los ensayos de la grabadora de UI05 con ASan y UBSan no detectaron incidencias. 
 
 La comprobación de sintaxis con cabeceras JUCE en Linux y la compilación cruzada a objeto Mach-O ARM64 del banco portátil de grabación son verificaciones parciales. Quedan fuera de su alcance el enlace y la ejecución del Standalone en el Mac.
 
+## UI05.1 en Apple Silicon
+
+El informe de compilación del Mac identifica macOS 26.5, JUCE 9.0.3 y ARM64 nativo. Se utilizaron las fuentes locales corregidas de UI05 para la entrega de plugins UI05.1. Estos resultados proceden del informe de entrega y se registran por separado de la prueba de Logic.
+
+| Comprobación | Resultado comunicado |
+| --- | --- |
+| Regresión | DSP 73/73, MIDI y SEQ HOLD 65/65, MIDI Learn 81/81 y adaptador JUCE 18/18. |
+| Paridad sonora | 144 000 fotogramas idénticos en el ensayo de referencia. |
+| AU | 14/14 comprobaciones de fábrica y selectores. |
+| VST3 | `pluginval` superado en los niveles 5 y 10. |
+| Empaquetado | AU y VST3 compilados. Firmas locales ad hoc verificadas tras extraer el ZIP, sin notarización. |
+
+### Uso musical del AU en Logic Pro
+
+**PASS funcional del 27 de diciembre.** Serx probó el instrumento en Logic y registró cuatro versiones de un riff original a 48 kHz. El [informe del Smoke 01](smoke-logic-01.md) reúne la configuración, los procesadores, el preset y el contraste de niveles, balance y suma mono. La evidencia disponible incluye siete capturas, un preset y cuatro WAV. Los archivos musicales se conservan en privado.
+
+La sesión demuestra que el AU se pudo utilizar y exportar en este contexto. No se midieron el consumo de CPU, la latencia ni la estabilidad en sesiones prolongadas. La firma de los binarios, los validadores y las pruebas de restauración tienen alcances distintos.
+
 ## Escucha y criterio de diseño
 
 La experiencia de interpretación identifica la saturación y la agresividad al abrir **CUTOFF** como parte del sonido buscado. La [auditoría de UI05.1](auditoria.md) documenta la causa del sesgo estéreo en el banco y la presencia de aliasing medible. La relevancia perceptiva del aliasing en la toma sigue abierta. Se mantiene el DSP de referencia.
 
 ## Comprobaciones pendientes
 
-- [ ] Identificar la revisión exacta de UI05.1 en el Mac y comprobar la conservación de ambas correcciones locales de UI04.
-- [ ] Documentar compilación, arquitectura y firma en el Mac de la revisión actual. Registrar la versión de JUCE, macOS y el identificador de cada producto.
+- [ ] Vincular los binarios probados con una revisión exacta de fuentes y sus identificadores. Confirmar la restauración del asistente y la duración de eco comunicada al host.
+- [ ] Registrar la compilación, firma y ejecución del Standalone UI05.1 en el Mac.
 - [ ] Probar con el M32 físico la recuperación del mapa y una toma completa con REC, STOP, TOMAS y apertura de los cuatro archivos.
-- [ ] Validar el AU correcto con `auval` y comprobar en Logic la recepción MIDI, el tempo, las colas y la reapertura del proyecto.
-- [ ] Verificar el VST3 en un host compatible. Registrar por separado la automatización y la restauración de estado por instancia.
+- [ ] Ejecutar `auval -v` sobre la revisión identificada. En Logic, comprobar por separado los eventos MIDI, los cambios de tempo, el fin de las colas y la reapertura con el estado de cada instancia.
+- [ ] Ejecutar el validador de Steinberg y verificar el VST3 en un host compatible. Registrar por separado la automatización y la restauración de estado por instancia.
 - [ ] Si se quiere evaluar la audibilidad del aliasing, realizar la [comparación controlada](auditoria.md#prueba-de-escucha-pendiente) con niveles igualados.
 
 La documentación pública no constituye una distribución de plugins. No se declara una certificación externa, una validación de todos los hosts ni una equivalencia medida con un instrumento físico.

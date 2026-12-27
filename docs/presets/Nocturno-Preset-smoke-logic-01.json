@@ -1,0 +1,338 @@
+{
+  "format": "LAB-PR5/PRESET",
+  "version": 1,
+  "parameters": {
+    "rev": 2.0,
+    "preamp": 3.0,
+    "age": 1.0,
+    "drift": 1.0,
+    "variation": 0.987009525299,
+    "drive": 0.150325059891,
+    "poly_filter_env": 0.314794003963,
+    "poly_osc_b": 0.0,
+    "pm_freq_a": 0.0,
+    "pm_pw_a": 0.0,
+    "pm_filter": 1.0,
+    "freq_a": 0.389400005341,
+    "pw_a": 0.5,
+    "a_saw": 1.0,
+    "a_pulse": 0.0,
+    "a_sync_b": 0.0,
+    "osc_b_freq": 0.490099996328,
+    "osc_b_fine": 0.5,
+    "osc_b_pw": 0.689712762833,
+    "b_saw": 0.0,
+    "b_triangle": 1.0,
+    "b_pulse": 0.0,
+    "b_low": 0.0,
+    "b_key": 1.0,
+    "mix_a": 0.792372345924,
+    "mix_b": 0.610000014305,
+    "mix_noise": 0.0,
+    "cutoff": 0.447200000286,
+    "res": 0.034699998796,
+    "filter_env": 0.509999990463,
+    "key_track": 1.0,
+    "lfo_rate": 0.0,
+    "lfo_saw": 0.0,
+    "lfo_tri": 0.0,
+    "lfo_square": 0.0,
+    "vcf_attack": 0.003052055836,
+    "vcf_decay": 0.689858675003,
+    "vcf_sustain": 0.713927984238,
+    "vcf_release": 0.656197309494,
+    "vca_attack": 0.0,
+    "vca_decay": 0.721789240837,
+    "vca_sustain": 0.702119112015,
+    "vca_release": 0.619087100029,
+    "unison": 1.0,
+    "glide": 0.10000000149,
+    "spread": 0.379999995232,
+    "source_mix": 0.0,
+    "wm_freq_a": 1.0,
+    "wm_freq_b": 1.0,
+    "wm_pw_a": 0.0,
+    "wm_pw_b": 0.0,
+    "wm_filter": 0.0,
+    "expr_vel_filter": 0.330000013113,
+    "expr_vel_amp": 0.479999989271,
+    "expr_aftertouch": 0.20000000298,
+    "at_dest": 0.0,
+    "cc11": 1.0,
+    "arp_mode": 0.0,
+    "arp_rate": 3.0,
+    "octaves": 0.0,
+    "arp_gate": 0.490000009537,
+    "arp_swing": 0.0,
+    "arp_sync": 1.0,
+    "arp_hold": 0.0,
+    "pre_input": 0.53974711895,
+    "pre_iron_amt": 0.319999992847,
+    "pre_bias": 0.5,
+    "pre_output": 0.601831376553,
+    "auto_gain": 0.0,
+    "fx_pos": 0.0,
+    "pre_bypass": 0.0,
+    "reverb": 1.0,
+    "reverb_type": 1.0,
+    "verb_decay": 0.7288864851,
+    "verb_mix": 0.353341937065,
+    "chorus": 0.0,
+    "bbd_rate": 0.259999990463,
+    "bbd_depth": 0.370000004768,
+    "bbd_mix": 0.289999991655,
+    "phaser": 0.0,
+    "phaser_rate": 0.219999998808,
+    "phaser_depth": 0.360000014305,
+    "phaser_mix": 0.259999990463,
+    "delay": 0.0,
+    "dly_sync": 0.0,
+    "ping_pong": 1.0,
+    "tape_time": 0.316622912884,
+    "tape_feedback": 0.71729773283,
+    "tape_sat": 0.558384776115,
+    "tape_wow": 0.140000000596,
+    "tape_flutter": 0.090000003576,
+    "tape_mix": 0.354120999575,
+    "source": 0.0,
+    "master": 0.821886897087,
+    "extended": 0.0,
+    "tempo": 120.0,
+    "host_sync": 1.0,
+    "pattern": 10.0,
+    "seq_hold": 1.0
+  },
+  "pattern": {
+    "format": "LAB-PR5/SEQ32",
+    "version": 1,
+    "kind": "user",
+    "stepCount": 32,
+    "stepUnit": "1/16",
+    "steps": [
+      {
+        "on": true,
+        "accent": false,
+        "gate": 50,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 50,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": true,
+        "gate": 14,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 54,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 40,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 56,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 58,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 54,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 68,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 42,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": true,
+        "gate": 42,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": true,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 64,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 46,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": true,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": true,
+        "accent": false,
+        "gate": 48,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      },
+      {
+        "on": false,
+        "accent": false,
+        "gate": 60,
+        "probability": 100,
+        "note": -1
+      }
+    ]
+  }
+}
