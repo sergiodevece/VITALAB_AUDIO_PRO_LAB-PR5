@@ -29,7 +29,11 @@ En Nocturno puedes sostener un arpegio, soltar las teclas y usar las dos manos p
 
 El WAV contiene el resultado sonoro. El MIDI registra las teclas y los controles recibidos. Los dos archivos JSON conservan el sonido y el mapa iniciales. La [guía de grabación](docs/grabadora.md) explica qué se puede recuperar de cada uno.
 
-## Estado a 27 de diciembre de 2026
+## Estado a 31 de diciembre de 2026
+
+**[Cierre documental de diciembre](docs/cierre-diciembre-2026.md).** El 28 de diciembre se entregó un candidato Standalone universal UI05.1 para Intel y Apple Silicon, mediante compilación cruzada. Sus 283 pruebas de banco y la paridad del adaptador fueron comunicadas por el entorno de entrega; la ejecución física de este candidato en ambos Mac sigue pendiente. La propuesta de diagnóstico mono de LAB2C y LABQ8 no se ha ejecutado.
+
+### Evidencias anteriores (27 de diciembre de 2026)
 
 **UI05.1** incorpora la firma *designed by SerxDev* sobre AGE, DRIFT y VARIATION. Mantiene la grabadora de UI05 y el sonido de referencia. El AU y el VST3 se compilaron y firmaron localmente para Apple Silicon. El [historial](docs/validacion.md) distingue las pruebas de cada formato.
 
@@ -43,7 +47,7 @@ La auditoría de UI05.1 encontró que el primer eco del ping-pong explica la inc
 | Flujo de grabación, archivos de una toma y solución de avisos | [Grabadora del Standalone](docs/grabadora.md) |
 | Voces, rutas del previo, efectos, sobremuestreo e hilos de captura | [Arquitectura de audio](docs/arquitectura.md) |
 | Identificadores, rangos, opciones y valores iniciales | [Los 99 parámetros](docs/parametros.md) |
-| Versiones, formatos probados y comprobaciones pendientes | [Historial y validación](docs/validacion.md) |
+| Versiones, formatos probados y comprobaciones pendientes | [Historial y validación](docs/validacion.md) · [Cierre de diciembre](docs/cierre-diciembre-2026.md) |
 | Configuración en Logic, cuatro cadenas y resultados en mono y estéreo | [Smoke 01](docs/smoke-logic-01.md) · [Mediciones CSV](docs/datos/smoke-logic-01.csv) |
 | Estéreo, aliasing, barrido de CUTOFF y criterios de escucha | [Auditoría](docs/auditoria.md) · [Gráficas en PDF](docs/Nocturno-UI05.1-Auditoria.pdf) · [Datos CSV](docs/datos/README.md) |
 
